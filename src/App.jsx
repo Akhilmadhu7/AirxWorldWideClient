@@ -5,6 +5,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Toaster } from "react-hot-toast";
 import ScratchWinModal from "./components/ScratchWinModal";
 import { useEffect, useState } from "react";
+import { HelmetProvider } from "react-helmet-async";
 
 // All Scratch & Win settings are maintained here.
 const SCRATCH_CONFIG = {
@@ -53,12 +54,13 @@ function App() {
   };
 
   return (
-    <BrowserRouter>
-      <Toaster
-        position="top-right"
-        toastOptions={{
-          duration: 5000,
-          success: {
+    <HelmetProvider>
+      <BrowserRouter>
+        <Toaster
+          position="top-right"
+          toastOptions={{
+            duration: 5000,
+            success: {
             style: {
               background: "#f0fdf4",
               color: "#15803d",
@@ -99,7 +101,8 @@ function App() {
         </Route>
       </Routes>
     </BrowserRouter>
-  );
+  </HelmetProvider>
+  )
 }
 
 export default App;

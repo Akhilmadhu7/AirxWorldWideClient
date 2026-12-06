@@ -7,10 +7,15 @@ import TrackingCard from "./TrackingCard";
 import Associates from "./Associates";
 import VolumetricCalculator from "./VolumetricCalculator";
 import CustomerQuote from "./CustomerQuote";
+import Seo from "./Seo";
 
 const Home = () => {
   return (
     <div className="bg-gray-50">
+      <Seo
+        title="Rayon Worldwide | International Courier & Logistics"
+        description="Fast, reliable international courier services from India to worldwide destinations."
+      />
       <HeroSection />
       <TrackingCard />
       <Services />
@@ -25,5 +30,6 @@ const Home = () => {
     </div>
   );
 };
+
 
 export default Home;
