@@ -82,6 +82,7 @@ const TrackingResultModal = ({ isOpen, onClose, trackingData, awbNo }) => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6">
           <InfoRow label="AWB No"        value={trackingData?.tracking_id} />
+          <InfoRow label="Forwarding No"        value={trackingData?.forward_number ?? "N/A"} />
           <InfoRow label="Ref No"        value={trackingData?.ref_no} />
           <InfoRow label="Booking Date"  value={formatDate(trackingData?.booking_date)} />
           <InfoRow label="Service"       value={trackingData?.service_name} />
